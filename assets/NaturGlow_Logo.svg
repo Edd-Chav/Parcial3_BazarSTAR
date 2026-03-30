@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+  
+  <!-- Outer circle badge -->
+  <circle cx="512" cy="460" r="320" fill="#F5F0E8"/>
+  <circle cx="512" cy="460" r="320" fill="none" stroke="#C9A84C" stroke-width="8"/>
+
+  <!-- Leaf petals forming flower (botanical feel) -->
+  <!-- Center -->
+  <circle cx="512" cy="420" r="48" fill="#C9A84C"/>
+
+  <!-- Petal top -->
+  <ellipse cx="512" cy="300" rx="38" ry="72" fill="#7DAA7A" opacity="0.9"/>
+  <!-- Petal bottom -->
+  <ellipse cx="512" cy="540" rx="38" ry="72" fill="#7DAA7A" opacity="0.9"/>
+  <!-- Petal left -->
+  <ellipse cx="392" cy="420" rx="72" ry="38" fill="#7DAA7A" opacity="0.9"/>
+  <!-- Petal right -->
+  <ellipse cx="632" cy="420" rx="72" ry="38" fill="#7DAA7A" opacity="0.9"/>
+  <!-- Petal top-left -->
+  <ellipse cx="427" cy="335" rx="38" ry="72" fill="#5E8C5A" opacity="0.8" transform="rotate(-45 427 335)"/>
+  <!-- Petal top-right -->
+  <ellipse cx="597" cy="335" rx="38" ry="72" fill="#5E8C5A" opacity="0.8" transform="rotate(45 597 335)"/>
+  <!-- Petal bottom-left -->
+  <ellipse cx="427" cy="505" rx="38" ry="72" fill="#5E8C5A" opacity="0.8" transform="rotate(45 427 505)"/>
+  <!-- Petal bottom-right -->
+  <ellipse cx="597" cy="505" rx="38" ry="72" fill="#5E8C5A" opacity="0.8" transform="rotate(-45 597 505)"/>
+
+  <!-- Center dot glow -->
+  <circle cx="512" cy="420" r="32" fill="#F5F0E8"/>
+  <circle cx="512" cy="420" r="16" fill="#C9A84C"/>
+
+  <!-- Wordmark -->
+  <text x="512" y="660" font-family="Georgia, serif" font-size="72" font-weight="normal" fill="#3D5A3E" text-anchor="middle" letter-spacing="8">NaturGlow</text>
+
+  <!-- Tagline -->
+  <text x="512" y="710" font-family="Georgia, serif" font-size="26" fill="#C9A84C" text-anchor="middle" letter-spacing="4" font-style="italic">natural skincare</text>
+</svg>
